@@ -8,159 +8,149 @@
 <meta name="author" content="Ayaan Khan Abeer">
 <style>
   :root{
-    --bg:#000000;
-    --card:#0f0f0f;
-    --border:#262626;
-    --text:#ffffff;
-    --muted:#b8b8b8;
-    --green:#25D366;
-    --blue:#1877F2;
+    --bg:#000000; --card:#0f0f0f; --border:#262626; --text:#ffffff; --muted:#b8b8b8;
+    --green:#25D366; --blue:#1877F2; --pink:#E1306C; --sky:#0088cc; --purple:#6001D2;
     --radius:14px;
   }
   *{margin:0;padding:0;box-sizing:border-box}
   body{font-family:Arial, Helvetica, sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
   img{display:block}
+  .page{max-width:900px;margin:0 auto;background:#000}
 
-  /* ===== COVER + PROFILE ===== */
+  /* ===== COVER - PHONE FIXED ===== */
   .cover-wrap{width:100%;background:#000;overflow:hidden}
-  .cover{width:100%;height:220px;object-fit:cover;display:block;background:#222}
+  .cover{width:100%;height:auto;object-fit:contain;display:block;background:#000}
   .profile-wrap{text-align:center;margin-top:-65px;position:relative;z-index:2;padding:0 16px}
   .profile{width:130px;height:130px;border-radius:50%;border:4px solid #000;object-fit:cover;background:#333;margin:0 auto}
   .profile-name{font-size:28px;font-weight:900;margin-top:10px;line-height:1.2}
-  .profile-bio{font-size:15px;color:#ddd;margin-top:6px;white-space:pre-wrap;max-width:600px;margin-left:auto;margin-right:auto}
+  .profile-bio{font-size:14px;color:#ddd;margin-top:8px;white-space:pre-wrap;max-width:600px;margin-left:auto;margin-right:auto;line-height:1.5}
 
-  /* MAIN LAYOUT */
   .container{max-width:680px;margin:0 auto;padding:0 16px 40px}
-
-  /* ABOUT */
   .section{margin-top:28px}
   .section-title{font-size:20px;font-weight:700;margin-bottom:10px}
-  .section-text{font-size:15px;color:var(--muted);white-space:pre-wrap}
+  .section-text{font-size:15px;color:var(--muted);white-space:pre-wrap;line-height:1.7}
+  .section-text b{color:#fff}
 
-  /* SKILL */
   .skill-list{display:flex;flex-direction:column;gap:12px;margin-top:12px}
   .skill-item{border:1px solid var(--border);background:var(--card);border-radius:var(--radius);padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
   .skill-item strong{font-size:15px;color:var(--text)}
   .skill-item span{font-size:13px;color:var(--muted);display:block;margin-top:2px}
   .skill-time{font-size:13px;color:#fff;background:#1f1f1f;border:1px solid var(--border);padding:5px 10px;border-radius:20px;white-space:nowrap;flex-shrink:0}
 
-  /* CONTACT */
   .contact-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
   .btn{border:1px solid #fff;color:#fff;padding:11px 22px;border-radius:30px;font-size:14px;font-weight:700;text-decoration:none;display:inline-block;text-align:center}
   .btn-whatsapp{background:var(--green);border-color:var(--green);color:#000}
   .btn-facebook{background:var(--blue);border-color:var(--blue);color:#fff}
-  .btn-email{background:transparent;border-color:#fff;color:#fff}
+  .btn-instagram{background:var(--pink);border-color:var(--pink);color:#fff}
+  .btn-telegram{background:var(--sky);border-color:var(--sky);color:#fff}
+  .btn-email{background:var(--purple);border-color:var(--purple);color:#fff}
   .contact-note{font-size:12px;color:#888;margin-top:14px}
   .footer{text-align:center;padding:20px 16px;color:#666;font-size:12px;border-top:1px solid var(--border)}
 
-  /* ===== PC / LAPTOP ===== */
+  /* ===== PC / LAPTOP - লম্বা হবে না ===== */
   @media (min-width:768px){
-    .cover{height:340px}
-    .profile-wrap{margin-top:-80px}
-    .profile{width:160px;height:160px}
-    .profile-name{font-size:36px}
-    .profile-bio{font-size:17px}
-    .container{max-width:900px;padding:0 32px 50px}
-    .section{margin-top:36px}
-    .section-title{font-size:24px}
+    .page{max-width:900px}
+    .cover{height:300px;object-fit:cover;object-position:center top}
+    .profile-wrap{margin-top:-75px}
+    .profile{width:150px;height:150px}
+    .profile-name{font-size:34px}
+    .profile-bio{font-size:15px}
+    .container{max-width:760px;padding:0 32px 50px}
+    .section{margin-top:32px}
+    .section-title{font-size:22px}
     .section-text{font-size:16px}
-    .skill-item{padding:16px 18px}
-    .btn{padding:12px 26px;font-size:15px}
-  }
-  @media (min-width:1200px){
-    .cover-wrap{max-width:1100px;margin:0 auto}
-    .container{max-width:1000px}
-    .cover{height:380px}
+    .btn{padding:12px 24px;font-size:15px}
   }
 </style>
 </head>
 <body>
+<div class="page">
 
-<!-- ===== 1. COVER + PROFILE ===== -->
 <div class="cover-wrap">
-  <img id="coverImg" class="cover" src="https://i.postimg.cc/brkQpGm3/file-000000007c608207bee3b3fcd5846552.png" alt="Dhaka Cyber Shield - D.C.S">
+  <img class="cover" src="https://i.postimg.cc/brkQpGm3/file-000000007c608207bee3b3fcd5846552.png" alt="Dhaka Cyber Shield - D.C.S">
 </div>
 
 <div class="profile-wrap">
-  <img id="profileImg" class="profile" src="https://i.postimg.cc/0NjDrXtx/IMG-20261215-WA0013.jpg" alt="Ayaan Khan Abeer">
-  <div id="profileName" class="profile-name">Ayaan Khan Abeer</div>
-  <div id="profileBio" class="profile-bio">Dhaka Cyber Shield - D.C.S
-Cyber Security Specialist | IT Expert</div>
+  <img class="profile" src="https://i.postimg.cc/0NjDrXtx/IMG-20261215-WA0013.jpg" alt="Ayaan Khan Abeer">
+  <div class="profile-name">AYAAN KHAN ABEER</div>
+  <div class="profile-bio">Cyber Security Specialist | IT Expert |
+Social Media Analyst | Solving Harassment Case &amp; Social Media All Account Recovery</div>
 </div>
 
 <main class="container">
 
-  <!-- 2. ABOUT -->
   <section class="section">
     <h2 class="section-title">About</h2>
-    <p class="section-text">Dhaka Cyber Shield - D.C.S
+    <p class="section-text"><b>AYAAN KHAN ABEER
 
-Ami Ayaan Khan Abeer. Cyber Security, Facebook Account Recovery ebong IT Support niye kaj kori.
+Founder of Dhaka Cyber Shield (D.C.S)
+Cyber Security Specialist | IT Expert | Social Media Analyst</b>
 
-Apnar hacked / disabled / locked account thakle amake message korun. Password / OTP kauke diben na.</p>
+I am Ayaan Khan Abeer, the Founder of Dhaka Cyber Shield (D.C.S), dedicated to providing digital security awareness, IT support, and social media-related assistance.
+
+As a Cyber Security Specialist, IT Expert, and Social Media Analyst, I focus on helping individuals address social media account-related issues, improve their digital security, and navigate online challenges.
+
+<b>My Expertise</b>
+
+- Social Media Account Recovery Assistance
+- Facebook Account Recovery Support
+- Disabled, Locked &amp; Hacked Account Assistance
+- Cyber Harassment Case Assistance
+- Social Media Security Analysis
+- Digital Security Awareness
+- IT Support &amp; Technical Solutions
+- Online Safety &amp; Account Protection
+
+<b>My Mission</b>
+
+My mission is to help people protect their digital identities, address online security challenges, and build a safer digital environment through responsible and professional support.
+
+At Dhaka Cyber Shield (D.C.S), I believe that digital safety, privacy, and online security are essential for everyone.
+
+<b>Need Help? D.C.S is Here — Your Digital Safety, Our Priority.</b></p>
   </section>
 
-  <!-- 3. SKILL + TIME -->
   <section class="section">
     <h2 class="section-title">Skill</h2>
     <div class="skill-list">
-      <div class="skill-item">
-        <div><strong>Facebook Account Recovery</strong><span>Hacked / Disabled / Locked Account</span></div>
-        <div class="skill-time">3 - 12 Hours</div>
-      </div>
-      <div class="skill-item">
-        <div><strong>Cyber Security Consultancy</strong><span>Account Security Setup & Protection</span></div>
-        <div class="skill-time">Same Day</div>
-      </div>
-      <div class="skill-item">
-        <div><strong>Social Media Security Audit</strong><span>Page / Profile Full Security Check</span></div>
-        <div class="skill-time">1 Din</div>
-      </div>
-      <div class="skill-item">
-        <div><strong>IT Expert Support</strong><span>Email Recovery & General IT Help</span></div>
-        <div class="skill-time">Same Day</div>
-      </div>
+      <div class="skill-item"><div><strong>Facebook Account Recovery</strong><span>Hacked / Disabled / Locked Account</span></div><div class="skill-time">20Minutes - 48 Hours  Hours</div></div>
+      <div class="skill-item"><div><strong>Cyber Security Consultancy</strong><span>Account Security Setup &amp; Protection</span></div><div class="skill-time">10 Years</div></div>
+      <div class="skill-item"><div><strong>Social Media Security Audit</strong><span>Page / Profile Full Security Check</span></div><div class="skill-time">10 Years</div></div>
+      <div class="skill-item"><div><strong>IT Expert Support</strong><span>Email Recovery &amp; General IT Help</span></div><div class="skill-time">10 Years</div></div>
     </div>
   </section>
 
-  <!-- 4. CONTACT -->
   <section class="section">
     <h2 class="section-title">Contact</h2>
     <div class="contact-list">
       <a id="whatsappBtn" class="btn btn-whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
       <a id="facebookBtn" class="btn btn-facebook" href="#" target="_blank" rel="noopener">Facebook</a>
-      <a id="emailBtn" class="btn btn-email" href="#" target="_blank" rel="noopener">Email</a>
+      <a id="instagramBtn" class="btn btn-instagram" href="#" target="_blank" rel="noopener">Instagram</a>
+      <a id="telegramBtn" class="btn btn-telegram" href="#" target="_blank" rel="noopener">Telegram</a>
+      <a id="emailBtn" class="btn btn-email" href="#" target="_blank" rel="noopener">Yahoo Mail</a>
     </div>
-    <p class="contact-note">Warning: Kokhono kauke apnar Password / OTP diben na.</p>
   </section>
 
 </main>
 
 <footer class="footer">© 2026 Dhaka Cyber Shield - D.C.S | Ayaan Khan Abeer</footer>
+</div>
 
 <script>
-  // CONFIG - Final - Sob thik ache
   const CONFIG = {
-    cover: "https://i.postimg.cc/brkQpGm3/file-000000007c608207bee3b3fcd5846552.png",
-    profile: "https://i.postimg.cc/0NjDrXtx/IMG-20261215-WA0013.jpg",
-    name: "Ayaan Khan Abeer",
-    bio: "Dhaka Cyber Shield - D.C.S\nCyber Security Specialist | IT Expert",
     whatsappNumber: "+8801852745478",
     facebookUrl: "https://www.facebook.com/ayaan.khan.abeer",
-    email: "ayaankhanabeer@gmail.com"
+    instagramUrl: "https://www.instagram.com/ayaan.khan.abeer",
+    telegramUrl: "https://t.me/ayaankhanabeer",
+    email: "ayaankhanabeer@yahoo.com"
   };
-
-  document.getElementById('coverImg').src = CONFIG.cover;
-  document.getElementById('profileImg').src = CONFIG.profile;
-  document.getElementById('profileName').innerText = CONFIG.name;
-  document.getElementById('profileBio').innerText = CONFIG.bio;
-
   let waNum = CONFIG.whatsappNumber.replace(/[^0-9]/g, '');
   if (waNum.startsWith('0')) waNum = '880' + waNum.slice(1);
   document.getElementById('whatsappBtn').href = "https://wa.me/" + waNum + "?text=" + encodeURIComponent("Assalamu Alaikum, Dhaka Cyber Shield theke help lagbe.");
   document.getElementById('facebookBtn').href = CONFIG.facebookUrl;
-  document.getElementById('emailBtn').href = "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(CONFIG.email) + "&su=" + encodeURIComponent("Help Needed - Dhaka Cyber Shield") + "&body=" + encodeURIComponent("Assalamu Alaikum,");
+  document.getElementById('instagramBtn').href = CONFIG.instagramUrl;
+  document.getElementById('telegramBtn').href = CONFIG.telegramUrl;
+  document.getElementById('emailBtn').href = "https://compose.mail.yahoo.com/?to=" + encodeURIComponent(CONFIG.email) + "&subject=" + encodeURIComponent("Help Needed - Dhaka Cyber Shield") + "&body=" + encodeURIComponent("Assalamu Alaikum,");
 </script>
-
 </body>
 </html>
